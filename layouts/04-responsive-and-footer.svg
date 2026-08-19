@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Poppins, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1920" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1920" height="8" fill="#E62C1D"/>
+
+  <text x="96" y="112" fill="#E62C1D" font-size="15" font-weight="600" letter-spacing="3.4">RESPONSIVE &amp; CLOSE</text>
+  <text x="96" y="166" fill="#090909" font-size="46" font-weight="700" letter-spacing="-1">One column at 980px. Charcoal at the close.</text>
+  <text x="96" y="204" fill="#5A6067" font-size="18">Nothing is hidden on small screens — every grid collapses to a single, ordered column.</text>
+  <line x1="96" y1="242" x2="1824" y2="242" stroke="#E3E6E9"/>
+
+  <!-- ============ DESKTOP FRAME ============ -->
+  <text x="96" y="292" fill="#8A9199" font-size="12" font-weight="600" letter-spacing="2.2">DESKTOP · 1600PX CONTAINER · 72PX GUTTER</text>
+  <g transform="translate(96,312)">
+    <rect width="620" height="386" fill="#FFFFFF" stroke="#E3E6E9"/>
+    <rect width="620" height="30" fill="#FFFFFF"/>
+    <line x1="0" y1="30" x2="620" y2="30" stroke="#E3E6E9"/>
+    <circle cx="26" cy="15" r="5.5" fill="none" stroke="#090909" stroke-width="1.3"/>
+    <circle cx="33" cy="15" r="5.5" fill="none" stroke="#090909" stroke-width="1.3"/>
+    <rect x="250" y="12" width="26" height="5" rx="2.5" fill="#8A9199"/>
+    <rect x="286" y="12" width="32" height="5" rx="2.5" fill="#8A9199"/>
+    <rect x="328" y="12" width="24" height="5" rx="2.5" fill="#8A9199"/>
+    <rect x="362" y="12" width="28" height="5" rx="2.5" fill="#8A9199"/>
+    <rect x="520" y="7" width="86" height="17" fill="#E62C1D"/>
+
+    <rect y="30" width="620" height="180" fill="#04182E"/>
+    <path d="M380 30h240v180H380z" fill="#0B2E52"/>
+    <circle cx="470" cy="120" r="72" fill="none" stroke="#1B4C7E" stroke-width="2"/>
+    <circle cx="510" cy="120" r="72" fill="none" stroke="#1B4C7E" stroke-width="2"/>
+    <circle cx="490" cy="120" r="9" fill="#E62C1D"/>
+    <rect x="34" y="82" width="190" height="16" rx="4" fill="#FFFFFF"/>
+    <rect x="34" y="106" width="140" height="16" rx="4" fill="#FFFFFF"/>
+    <rect x="34" y="138" width="200" height="6" rx="3" fill="#5B7391"/>
+    <rect x="34" y="152" width="160" height="6" rx="3" fill="#5B7391"/>
+    <rect x="34" y="172" width="96" height="24" fill="#E62C1D"/>
+    <rect x="140" y="172" width="92" height="24" fill="none" stroke="#7E93A8"/>
+
+    <rect y="210" width="620" height="70" fill="#003A69"/>
+    <g fill="#FFFFFF" opacity=".85">
+      <rect x="26" y="226" width="13" height="13" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.6"/><rect x="26" y="246" width="72" height="8" rx="4"/><rect x="26" y="262" width="60" height="5" rx="2.5"/>
+      <rect x="180" y="226" width="13" height="13" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.6"/><rect x="180" y="246" width="72" height="8" rx="4"/><rect x="180" y="262" width="60" height="5" rx="2.5"/>
+      <rect x="334" y="226" width="13" height="13" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.6"/><rect x="334" y="246" width="72" height="8" rx="4"/><rect x="334" y="262" width="60" height="5" rx="2.5"/>
+      <rect x="488" y="226" width="13" height="13" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.6"/><rect x="488" y="246" width="72" height="8" rx="4"/><rect x="488" y="262" width="60" height="5" rx="2.5"/>
+    </g>
+    <line x1="155" y1="210" x2="155" y2="280" stroke="#FFFFFF" opacity=".25"/>
+    <line x1="309" y1="210" x2="309" y2="280" stroke="#FFFFFF" opacity=".25"/>
+    <line x1="463" y1="210" x2="463" y2="280" stroke="#FFFFFF" opacity=".25"/>
+
+    <rect y="280" width="620" height="106" fill="#F3F3F3"/>
+    <rect x="26" y="298" width="130" height="80" rx="6" fill="#FFFFFF" stroke="#E3E6E9"/>
+    <path d="M26 304a6 6 0 0 1 6-6h118a6 6 0 0 1 6 6v34H26z" fill="#0B2E52"/>
+    <rect x="176" y="298" width="130" height="80" rx="6" fill="#FFFFFF" stroke="#E3E6E9"/>
+    <path d="M176 304a6 6 0 0 1 6-6h118a6 6 0 0 1 6 6v34H176z" fill="#0B2E52"/>
+    <rect x="326" y="298" width="130" height="80" rx="6" fill="#FFFFFF" stroke="#E3E6E9"/>
+    <path d="M326 304a6 6 0 0 1 6-6h118a6 6 0 0 1 6 6v34H326z" fill="#0B2E52"/>
+    <rect x="476" y="298" width="118" height="80" rx="6" fill="#E9ECEF"/>
+  </g>
+
+  <!-- ============ MOBILE FRAMES ============ -->
+  <text x="800" y="292" fill="#8A9199" font-size="12" font-weight="600" letter-spacing="2.2">MOBILE · ≤980PX · 26PX GUTTER</text>
+  <g transform="translate(800,312)">
+    <rect width="180" height="386" rx="14" fill="#FFFFFF" stroke="#C8CED4" stroke-width="1.5"/>
+    <rect x="1" y="1" width="178" height="26" rx="13" fill="#FFFFFF"/>
+    <circle cx="20" cy="14" r="5" fill="none" stroke="#090909" stroke-width="1.2"/>
+    <circle cx="26" cy="14" r="5" fill="none" stroke="#090909" stroke-width="1.2"/>
+    <rect x="120" y="7" width="46" height="14" fill="#E62C1D"/>
+    <line x1="1" y1="27" x2="179" y2="27" stroke="#E3E6E9"/>
+    <defs><clipPath id="mHero"><path d="M1 27h178v128H1z"/></clipPath></defs>
+    <g clip-path="url(#mHero)">
+      <path d="M1 27h178v128H1z" fill="#04182E"/>
+      <circle cx="112" cy="90" r="42" fill="none" stroke="#1B4C7E" stroke-width="1.6"/>
+      <circle cx="138" cy="90" r="42" fill="none" stroke="#1B4C7E" stroke-width="1.6"/>
+      <circle cx="125" cy="90" r="6" fill="#E62C1D"/>
+    </g>
+    <rect x="16" y="66" width="104" height="11" rx="3" fill="#FFFFFF"/>
+    <rect x="16" y="82" width="78" height="11" rx="3" fill="#FFFFFF"/>
+    <rect x="16" y="104" width="110" height="5" rx="2.5" fill="#5B7391"/>
+    <rect x="16" y="122" width="66" height="18" fill="#E62C1D"/>
+    <rect x="1" y="155" width="178" height="112" fill="#003A69"/>
+    <g fill="#FFFFFF" opacity=".85">
+      <rect x="16" y="164" width="11" height="11" rx="2.5" fill="none" stroke="#FFFFFF" stroke-width="1.4"/><rect x="16" y="180" width="64" height="7" rx="3"/>
+      <rect x="16" y="192" width="11" height="11" rx="2.5" fill="none" stroke="#FFFFFF" stroke-width="1.4"/><rect x="16" y="208" width="64" height="7" rx="3"/>
+      <rect x="16" y="220" width="11" height="11" rx="2.5" fill="none" stroke="#FFFFFF" stroke-width="1.4"/><rect x="16" y="236" width="64" height="7" rx="3"/>
+    </g>
+    <rect x="1" y="267" width="178" height="118" fill="#F3F3F3"/>
+    <rect x="16" y="280" width="148" height="46" rx="5" fill="#FFFFFF" stroke="#E3E6E9"/>
+    <path d="M16 285a5 5 0 0 1 5-5h138a5 5 0 0 1 5 5v20H16z" fill="#0B2E52"/>
+    <rect x="16" y="334" width="148" height="46" rx="5" fill="#FFFFFF" stroke="#E3E6E9"/>
+    <path d="M16 339a5 5 0 0 1 5-5h138a5 5 0 0 1 5 5v20H16z" fill="#0B2E52"/>
+  </g>
+
+  <g transform="translate(1020,312)">
+    <text y="20" fill="#090909" font-size="16" font-weight="600">What collapses</text>
+    <text y="52" fill="#5A6067" font-size="14">· Nav links give way to the red CTA, which stays.</text>
+    <text y="78" fill="#5A6067" font-size="14">· 4-up strip, 3-up cards and 50/50 splits become</text>
+    <text y="100" fill="#5A6067" font-size="14">&#160;&#160;one column, in reading order.</text>
+    <text y="126" fill="#5A6067" font-size="14">· Index rows stack; the action label moves left.</text>
+    <text y="152" fill="#5A6067" font-size="14">· Hero drops to 520px and the veil widens so the</text>
+    <text y="174" fill="#5A6067" font-size="14">&#160;&#160;headline never sits on the bright focus point.</text>
+    <text y="200" fill="#5A6067" font-size="14">· Nothing is hidden and nothing is re-ordered.</text>
+
+    <text y="252" fill="#090909" font-size="16" font-weight="600">Photography rules</text>
+    <text y="284" fill="#5A6067" font-size="14">· Real rooms, real conversation — never posed stock.</text>
+    <text y="310" fill="#5A6067" font-size="14">· Cool, low-key grade; navy shadows; one red accent</text>
+    <text y="332" fill="#5A6067" font-size="14">&#160;&#160;somewhere in frame.</text>
+    <text y="358" fill="#5A6067" font-size="14">· 16:10 crop everywhere. Faces sit above the fold line.</text>
+  </g>
+
+  <!-- ============ FOOTER SPEC ============ -->
+  <text x="96" y="762" fill="#8A9199" font-size="12" font-weight="600" letter-spacing="2.2">FOOTER · MICROLAND CHARCOAL, NOT BLACK</text>
+  <g transform="translate(96,782)">
+    <rect width="1728" height="196" fill="#343231"/>
+    
+    
+    
+
+    <g transform="translate(44,42)">
+      <path d="M19 4.6A10.4 10.4 0 0 1 19 21.4 10.4 10.4 0 0 1 19 4.6Z" fill="#E62C1D"/>
+      <circle cx="14" cy="13" r="10.4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+      <circle cx="24" cy="13" r="10.4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+      <text x="46" y="14" fill="#FFFFFF" font-size="19" font-weight="700" letter-spacing="1.3">PARALLAX</text>
+      <text x="46" y="26" fill="#B8B4B1" font-size="7" font-weight="600" letter-spacing="1.6">A MICROLAND CXO FORUM</text>
+      <text x="0" y="56" fill="#D6D3D1" font-size="13">A private forum brought together by Microland</text>
+      <text x="0" y="76" fill="#D6D3D1" font-size="13">for senior technology leaders.</text>
+      <g transform="translate(0,90)">
+        <circle cx="15" cy="15" r="15" fill="#FFFFFF"/>
+        <circle cx="55" cy="15" r="15" fill="#FFFFFF"/>
+        <circle cx="95" cy="15" r="15" fill="#FFFFFF"/>
+        <circle cx="135" cy="15" r="15" fill="#FFFFFF"/>
+        <g fill="#343231" fill-opacity="1">
+          <path d="M9.6 9.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM8.6 13h2v8h-2zM12 13h1.9v1.1a2.1 2.1 0 0 1 1.9-1.2c2 0 2.4 1.3 2.4 2.9V21h-2v-3.6c0-.8 0-1.7-1-1.7s-1.2.8-1.2 1.6V21h-2z"/>
+          <path d="M52.6 9.6h1.9l3 4 3.3-4h1.1l-3.9 4.6L62 21h-1.9l-3.2-4.3L53.3 21h-1.1l4.2-5z"/>
+          <path d="M104 12.4c-.2-.8-.8-1.4-1.6-1.6-1.4-.4-7-.4-7-.4s-5.6 0-7 .4c-.8.2-1.4.8-1.6 1.6-.4 1.4-.4 4.3-.4 4.3s0 2.9.4 4.3c.2.8.8 1.4 1.6 1.6 1.4.4 7 .4 7 .4s5.6 0 7-.4c.8-.2 1.4-.8 1.6-1.6.4-1.4.4-4.3.4-4.3s0-2.9-.4-4.3zM93.4 19.3v-5.2l4.5 2.6z" transform="translate(0,-1.7)"/>
+          <path d="M135 9.4c1.9 0 2.1 0 2.9.05.7.03 1.1.15 1.3.25.33.13.57.29.82.54.25.25.41.49.54.82.1.25.22.63.25 1.34.05.76.05 1 .05 2.9s0 2.14-.05 2.9c-.03.71-.15 1.09-.25 1.34-.13.33-.29.57-.54.82-.25.25-.49.41-.82.54-.25.1-.63.22-1.34.25-.76.05-1 .05-2.9.05s-2.14 0-2.9-.05c-.71-.03-1.09-.15-1.34-.25a2.3 2.3 0 0 1-.82-.54 2.3 2.3 0 0 1-.54-.82c-.1-.25-.22-.63-.25-1.34-.05-.76-.05-1-.05-2.9s0-2.14.05-2.9c.03-.71.15-1.09.25-1.34.13-.33.29-.57.54-.82.25-.25.49-.41.82-.54.25-.1.63-.22 1.34-.25.76-.05 1-.05 2.9-.05zm0 2a3.9 3.9 0 1 0 0 7.8 3.9 3.9 0 0 0 0-7.8zm0 6.43a2.53 2.53 0 1 1 0-5.06 2.53 2.53 0 0 1 0 5.06zm4.97-6.58a.91.91 0 1 1-1.82 0 .91.91 0 0 1 1.82 0z"/>
+        </g>
+      </g>
+      <text x="0" y="140" fill="#A5A19E" font-size="12">© Microland Limited 2026</text>
+    </g>
+
+    <g fill="#D6D3D1" font-size="13">
+      <text x="560" y="46" fill="#FFFFFF" font-size="10" font-weight="600" letter-spacing="1.6">EXPLORE</text>
+      <text x="560" y="76">Perspectives</text><text x="560" y="100">Conversations</text>
+      <text x="560" y="124">Research</text><text x="560" y="148">Podcasts</text>
+
+      <text x="900" y="46" fill="#FFFFFF" font-size="10" font-weight="600" letter-spacing="1.6">CHANNELS</text>
+      <text x="900" y="76">Parallax Pulse</text><text x="900" y="100">Parallax Papers</text>
+      <text x="900" y="124">Parallax Rooms</text><text x="900" y="148">Parallax Fellows</text>
+
+      <text x="1240" y="46" fill="#FFFFFF" font-size="10" font-weight="600" letter-spacing="1.6">ABOUT</text>
+      <text x="1240" y="76">How it works</text><text x="1240" y="100">Membership</text>
+      <text x="1240" y="124">Contact</text><text x="1240" y="148">Microland.com</text>
+    </g>
+    <g fill="#A5A19E" font-size="12">
+      <text x="1560" y="76">Privacy Policy</text>
+      <text x="1560" y="100">Terms of Use</text>
+      <text x="1560" y="124">Cookie Policy</text>
+    </g>
+  </g>
+  <text x="96" y="1010" fill="#5A6067" font-size="14">Microland charcoal #343231, flat — the same neutral the corporate site closes on. White social pills, charcoal glyphs, red on hover.</text>
+
+  <line x1="96" y1="1032" x2="1824" y2="1032" stroke="#E3E6E9"/>
+  <text x="96" y="1062" fill="#8A9199" font-size="12" letter-spacing="1.2">PARALLAX MICROSITE · RESPONSIVE &amp; FOOTER · 04 OF 04</text>
+  <text x="1824" y="1062" fill="#8A9199" font-size="12" text-anchor="end">Microland Limited</text>
+</svg>

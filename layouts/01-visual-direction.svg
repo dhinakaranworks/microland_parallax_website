@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Poppins, 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1920" height="1080" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1920" height="8" fill="#E62C1D"/>
+
+  <!-- title -->
+  <text x="96" y="112" fill="#E62C1D" font-size="15" font-weight="600" letter-spacing="3.4">VISUAL DIRECTION</text>
+  <text x="96" y="166" fill="#090909" font-size="46" font-weight="700" letter-spacing="-1">Parallax — a Microland CXO forum</text>
+  <text x="96" y="204" fill="#5A6067" font-size="18">Restrained editorial system. Navy structure, one red focus point, generous white space.</text>
+  <line x1="96" y1="242" x2="1824" y2="242" stroke="#E3E6E9" stroke-width="1"/>
+
+  <!-- ============ COLOUR ============ -->
+  <text x="96" y="300" fill="#8A9199" font-size="12" font-weight="600" letter-spacing="2.4">01 — COLOUR</text>
+  <g>
+    <rect x="96" y="322" width="180" height="150" fill="#003A69"/>
+    <text x="96" y="496" fill="#090909" font-size="14" font-weight="600">Microland Navy</text>
+    <text x="96" y="518" fill="#8A9199" font-size="13">#003A69</text>
+
+    <rect x="292" y="322" width="180" height="150" fill="#04182E"/>
+    <text x="292" y="496" fill="#090909" font-size="14" font-weight="600">Deep Navy</text>
+    <text x="292" y="518" fill="#8A9199" font-size="13">#04182E</text>
+
+    <rect x="488" y="322" width="180" height="150" fill="#E62C1D"/>
+    <text x="488" y="496" fill="#090909" font-size="14" font-weight="600">Signal Red</text>
+    <text x="488" y="518" fill="#8A9199" font-size="13">#E62C1D</text>
+
+    <rect x="684" y="322" width="180" height="150" fill="#F3F3F3" stroke="#E3E6E9"/>
+    <text x="684" y="496" fill="#090909" font-size="14" font-weight="600">Paper Grey</text>
+    <text x="684" y="518" fill="#8A9199" font-size="13">#F3F3F3</text>
+
+    <rect x="880" y="322" width="180" height="150" fill="#090909"/>
+    <text x="880" y="496" fill="#090909" font-size="14" font-weight="600">Ink</text>
+    <text x="880" y="518" fill="#8A9199" font-size="13">#090909</text>
+  </g>
+  <text x="96" y="562" fill="#5A6067" font-size="14">Red is never decoration. It marks one action, one state or one focus point per view.</text>
+
+  <!-- ============ TYPE ============ -->
+  <text x="1120" y="300" fill="#8A9199" font-size="12" font-weight="600" letter-spacing="2.4">02 — TYPE</text>
+  <text x="1120" y="360" fill="#090909" font-size="44" font-weight="700" letter-spacing="-1.4">See Further, Together.</text>
+  <text x="1120" y="386" fill="#8A9199" font-size="12">Display · Poppins Bold 700 · tracking −3.5%</text>
+
+  <text x="1120" y="434" fill="#090909" font-size="26" font-weight="700" letter-spacing="-.5">Section heading, 32/38</text>
+  <text x="1120" y="458" fill="#8A9199" font-size="12">H2 · Poppins Bold 700</text>
+
+  <text x="1120" y="502" fill="#090909" font-size="17" font-weight="600">Card title, 17.5/23</text>
+  <text x="1120" y="524" fill="#8A9199" font-size="12">H3 · Poppins SemiBold 600</text>
+
+  <text x="1120" y="562" fill="#5A6067" font-size="15">Body copy runs at 15/26 in warm grey. Measure is capped at 46–56 characters.</text>
+  <text x="1120" y="590" fill="#E62C1D" font-size="11" font-weight="600" letter-spacing="1.8">KICKER · 11PX · TRACKING 16%</text>
+
+  <!-- ============ ICONS ============ -->
+  <text x="96" y="662" fill="#8A9199" font-size="12" font-weight="600" letter-spacing="2.4">03 — ICON SYSTEM</text>
+  <g>
+    <!-- perspectives -->
+    <circle cx="136" cy="726" r="34" fill="#EDF2F7"/>
+    <g transform="translate(118,708) scale(1.5)" fill="none" stroke="#003A69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>
+    </g>
+    <circle cx="149" cy="713" r="3.6" fill="#E62C1D"/>
+    <text x="136" y="794" fill="#5A6067" font-size="13" text-anchor="middle">Perspectives</text>
+
+    <!-- conversations -->
+    <circle cx="276" cy="726" r="34" fill="#EDF2F7"/>
+    <g transform="translate(258,708) scale(1.5)" fill="none" stroke="#003A69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+      <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/>
+    </g>
+    <circle cx="289" cy="713" r="3.6" fill="#E62C1D"/>
+    <text x="276" y="794" fill="#5A6067" font-size="13" text-anchor="middle">Conversations</text>
+
+    <!-- research -->
+    <circle cx="416" cy="726" r="34" fill="#EDF2F7"/>
+    <g transform="translate(398,708) scale(1.5)" fill="none" stroke="#003A69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/>
+      <path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 18v-1"/><path d="M12 18v-6"/><path d="M16 18v-3"/>
+    </g>
+    <circle cx="429" cy="713" r="3.6" fill="#E62C1D"/>
+    <text x="416" y="794" fill="#5A6067" font-size="13" text-anchor="middle">Research</text>
+
+    <!-- podcasts -->
+    <circle cx="556" cy="726" r="34" fill="#EDF2F7"/>
+    <g transform="translate(538,708) scale(1.5)" fill="none" stroke="#003A69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/>
+    </g>
+    <circle cx="569" cy="713" r="3.6" fill="#E62C1D"/>
+    <text x="556" y="794" fill="#5A6067" font-size="13" text-anchor="middle">Podcasts</text>
+
+    <!-- community -->
+    <circle cx="696" cy="726" r="34" fill="#EDF2F7"/>
+    <g transform="translate(678,708) scale(1.5)" fill="none" stroke="#003A69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/>
+    </g>
+    <circle cx="709" cy="713" r="3.6" fill="#E62C1D"/>
+    <text x="696" y="794" fill="#5A6067" font-size="13" text-anchor="middle">Community</text>
+
+    <!-- invitation -->
+    <circle cx="836" cy="726" r="34" fill="#EDF2F7"/>
+    <g transform="translate(818,708) scale(1.5)" fill="none" stroke="#003A69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/><path d="m16 19 2 2 4-4"/>
+    </g>
+    <circle cx="849" cy="713" r="3.6" fill="#E62C1D"/>
+    <text x="836" y="794" fill="#5A6067" font-size="13" text-anchor="middle">Invitation</text>
+  </g>
+  <text x="96" y="838" fill="#5A6067" font-size="14">Lucide base · 1.8px navy stroke (white on navy) · one red focus dot, top-right. Used in the pillar strip and the content index only — headings and cards stay type-only.</text>
+
+  <!-- ============ COMPONENTS ============ -->
+  <text x="1120" y="662" fill="#8A9199" font-size="12" font-weight="600" letter-spacing="2.4">04 — CORE COMPONENTS</text>
+  <rect x="1120" y="690" width="230" height="52" fill="#E62C1D"/>
+  <text x="1235" y="722" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle">Request an invitation</text>
+  <rect x="1372" y="690" width="200" height="52" fill="none" stroke="#E3E6E9" stroke-width="1.5"/>
+  <text x="1472" y="722" fill="#090909" font-size="14" font-weight="600" text-anchor="middle">Secondary</text>
+  <rect x="1594" y="690" width="200" height="52" fill="none" stroke="#04182E" stroke-width="1.5"/>
+  <text x="1694" y="722" fill="#04182E" font-size="14" font-weight="600" text-anchor="middle">On dark / ghost</text>
+
+  <!-- card component -->
+  <rect x="1120" y="776" width="300" height="176" fill="#FFFFFF" stroke="#E3E6E9" rx="10"/>
+  <path d="M1120 786a10 10 0 0 1 10-10h280a10 10 0 0 1 10 10v88h-300z" fill="#04182E"/>
+  <text x="1140" y="898" fill="#E62C1D" font-size="9" font-weight="600" letter-spacing="1.4">PERSPECTIVE</text>
+  <rect x="1140" y="910" width="230" height="9" rx="4" fill="#090909"/>
+  <rect x="1140" y="926" width="180" height="9" rx="4" fill="#090909"/>
+  <text x="1120" y="978" fill="#8A9199" font-size="13">Content card · 16:10 image, kicker, title, kicker</text>
+
+  <!-- list row component -->
+  <line x1="1470" y1="776" x2="1824" y2="776" stroke="#E3E6E9"/>
+  <circle cx="1492" cy="808" r="16" fill="#EDF2F7"/>
+  <rect x="1524" y="802" width="96" height="9" rx="4" fill="#090909"/>
+  <rect x="1650" y="802" width="90" height="9" rx="4" fill="#8A9199"/>
+  <text x="1824" y="812" fill="#E62C1D" font-size="9" font-weight="600" letter-spacing="1.4" text-anchor="end">READ</text>
+  <line x1="1470" y1="840" x2="1824" y2="840" stroke="#E3E6E9"/>
+  <circle cx="1492" cy="872" r="16" fill="#EDF2F7"/>
+  <rect x="1524" y="866" width="110" height="9" rx="4" fill="#090909"/>
+  <rect x="1650" y="866" width="70" height="9" rx="4" fill="#8A9199"/>
+  <text x="1824" y="876" fill="#E62C1D" font-size="9" font-weight="600" letter-spacing="1.4" text-anchor="end">LISTEN</text>
+  <line x1="1470" y1="904" x2="1824" y2="904" stroke="#E3E6E9"/>
+  <text x="1470" y="978" fill="#8A9199" font-size="13">Index row · icon, label, format, action</text>
+
+  <!-- footer strip of board -->
+  <line x1="96" y1="1006" x2="1824" y2="1006" stroke="#E3E6E9"/>
+  <text x="96" y="1040" fill="#8A9199" font-size="12" letter-spacing="1.2">PARALLAX MICROSITE · VISUAL DIRECTION · 01 OF 04</text>
+  <text x="1824" y="1040" fill="#8A9199" font-size="12" text-anchor="end">Microland Limited</text>
+</svg>
